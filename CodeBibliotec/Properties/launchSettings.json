@@ -1,0 +1,28 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+        "commandName": "Project",
+        "dotnetRunMessages": true,
+        "launchBrowser": true,
+        //lançar navegador quando o projeto for iniciado
+        "launchUrl": "swagger",
+        //launchUrl = para abrir uma URL (link, endereço web) externa a partir de um aplicativo.
+        //Ou seja, endereço: "swagger" - foi escolhido essa URL, mas a api funciona normalmente sem, é muito bom/recomendado para visualização  /  facilitar o acesso
+        "applicationUrl": "http://localhost:5120",
+        "environmentVariables": {
+            "ASPNETCORE_ENVIRONMENT": "Development"
+        }
+    },
+    "https": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+        "launchBrowser": true,
+        "launchUrl": "swagger",
+      "applicationUrl": "https://localhost:7055;http://localhost:5120",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
